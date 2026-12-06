@@ -1,0 +1,10 @@
+@inproceedings{tan2026agentic,
+  title = {Agentic Relationship Harm: Benchmarking and Gating Relational Manipulation in AI Agents},
+  author = {Tan, Pei-Sze and Igarashi, Tasuku and Echizen, Isao},
+  booktitle = {Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society},
+  year = {2026},
+  volume = {9},
+  number = {3},
+  doi = {10.1609/aies.v9i3.43289},
+  url = {https://doi.org/10.1609/aies.v9i3.43289}
+}
