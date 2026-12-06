@@ -10,7 +10,7 @@ Here are my recent publications:
 
 * **Tan, Pei-Sze**, Igarashi, Tasuku, Echizen, Isao. (2026).
   *Agentic Relationship Harm: Benchmarking and Gating Relational Manipulation in AI Agents.*
-  AAAI/ACM Conference on AI, Ethics, and Society (AIES 2026). To appear.
+  AAAI/ACM Conference on AI, Ethics, and Society (AIES 2026). [DOI: 10.1609/aies.v9i3.43289](https://doi.org/10.1609/aies.v9i3.43289).
 
 * Sun, M., Wu, Z., **Tan, Pei-Sze**, Lim, J. Y., Phan, R. C.-W., Leong, S. M. (2026).
   *LiteUAV-DETR: Scale-Aware Feature Routing for Real-Time UAV Detection.*
